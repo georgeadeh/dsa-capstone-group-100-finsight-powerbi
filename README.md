@@ -15,16 +15,16 @@ An executive 4-page Power BI financial analytics report developed by **Data Anal
 
 ## Dashboard Previews
 
-### 1. Executive Overview
+### Executive Overview
 ![Executive Overview](1.png)
 
-### 2. Revenue & Product Performance
+### Revenue & Product Performance
 ![Revenue & Product Performance](2.png)
 
-### 3. Expense & Cost Analysis
+### Expense & Cost Analysis
 ![Expense & Cost Analysis](3.png)
 
-### 4. Financial Deep-Dive & Audit
+### Financial Deep-Dive & Audit
 ![Financial Deep-Dive & Audit](4.png)
 
 ## Tech Stack & Assets
