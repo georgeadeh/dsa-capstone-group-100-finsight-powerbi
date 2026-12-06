@@ -13,6 +13,20 @@ An executive 4-page Power BI financial analytics report developed by **Data Anal
 3. **Expense & Cost Analysis:** Operating expense structure, variance tracking, and cost-to-revenue ratios.
 4. **Financial Deep-Dive & Audit:** Granular ledger-level insights and interactive filtering for stakeholder review.
 
+## Dashboard Previews
+
+### 1. Executive Overview
+![Executive Overview](1.png)
+
+### 2. Revenue & Product Performance
+![Revenue & Product Performance](2.png)
+
+### 3. Expense & Cost Analysis
+![Expense & Cost Analysis](3.png)
+
+### 4. Financial Deep-Dive & Audit
+![Financial Deep-Dive & Audit](4.png)
+
 ## Tech Stack & Assets
 * **BI & Visualization:** Microsoft Power BI Desktop (`.pbix`)
 * **Data Modeling & Calculations:** DAX (Data Analysis Expressions), Power Query (M)
