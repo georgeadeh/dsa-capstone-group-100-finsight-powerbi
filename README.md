@@ -1,4 +1,4 @@
-# FinSight Distribution & Consumer Products Ltd. Financial Performance Dashboard (Group 100)
+# FinSight Distribution & Consumer Products Ltd. — Financial Performance Dashboard (Group 100)
 
 An executive 4-page Power BI financial analytics report developed by **Data Analysis Capstone Group 100**. This project transforms raw general ledger and operational data into an interactive decision-support suite for FinSight Distribution & Consumer Products Ltd.
 
@@ -18,6 +18,17 @@ An executive 4-page Power BI financial analytics report developed by **Data Anal
 * **Data Modeling & Calculations:** DAX (Data Analysis Expressions), Power Query (M)
 * **Custom Styling:** `FinSight_Consulting_Theme.json` (standardized typography, layout, and color palette)
 * **Data Preparation:** Microsoft Excel
+
+## Contributors — Group 100
+
+| Name | Role / Contribution | GitHub |
+| :--- | :--- | :--- |
+| **George Adeh** | Team Lead & Technical/Visual Audit | [@georgeadeh](https://github.com/georgeadeh) |
+| **July** | Initial Power BI Draft & Collaborative Refinement | *[@username]* |
+| *[Member Name]* | *[Role / Contribution]* | *[@username]* |
+| *[Member Name]* | *[Role / Contribution]* | *[@username]* |
+| *[Member Name]* | *[Role / Contribution]* | *[@username]* |
+| *[Member Name]* | *[Role / Contribution]* | *[@username]* |
 
 ## Repository Structure
 ```text
