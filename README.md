@@ -24,8 +24,8 @@ An executive 4-page Power BI financial analytics report developed by **Data Anal
 | Name | Role / Contribution | GitHub |
 | :--- | :--- | :--- |
 | **George Adeh** | Team Lead & Technical/Visual Audit | [@georgeadeh](https://github.com/georgeadeh) |
-| **July** | Initial Power BI Draft & Collaborative Refinement | *[@username]* |
-| *[Member Name]* | *[Role / Contribution]* | *[@username]* |
+| **Kehinde Timilehin Mercy** | Initial Power BI Draft & Collaborative Refinement | *[kehindetimilehinutme2020@gmail.com]* |
+| *Olasumbo Abiodun* | *[Role / Contribution]* | *[olasumboabiodun23@gmail.com]* |
 | *[Member Name]* | *[Role / Contribution]* | *[@username]* |
 | *[Member Name]* | *[Role / Contribution]* | *[@username]* |
 | *[Member Name]* | *[Role / Contribution]* | *[@username]* |
