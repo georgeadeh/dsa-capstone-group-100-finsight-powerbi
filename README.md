@@ -58,11 +58,3 @@ An executive 4-page Power BI financial analytics report developed by **Data Anal
 | Testimony Oyedele | Inactive | testimonyoyedele34@gmail.com |
 | Victoria Omolara Idowu | Inactive | vicidvogue@gmail.com |
 
-## Repository Structure
-```text
-├── data/                         # Source datasets (cleaned/anonymized)
-├── theme/
-│   └── FinSight_Consulting_Theme.json
-├── screenshots/                  # Exported PNG previews of each dashboard page
-├── FinSight_Financial_Report.pbix
-└── README.md
