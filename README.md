@@ -1,4 +1,4 @@
-# FinSight Distribution & Consumer Products Ltd. — Financial Performance Dashboard (Group 100)
+# FinSight Distribution & Consumer Products Ltd. Financial Performance Dashboard (Group 100)
 
 An executive 4-page Power BI financial analytics report developed by **Data Analysis Capstone Group 100**. This project transforms raw general ledger and operational data into an interactive decision-support suite for FinSight Distribution & Consumer Products Ltd.
 
@@ -18,17 +18,30 @@ An executive 4-page Power BI financial analytics report developed by **Data Anal
 * **Data Modeling & Calculations:** DAX (Data Analysis Expressions), Power Query (M)
 * **Custom Styling:** `FinSight_Consulting_Theme.json` (standardized typography, layout, and color palette)
 * **Data Preparation:** Microsoft Excel
-
 ## Contributors — Group 100
 
-| Name | Role / Contribution | GitHub |
+| Name | Role / Contribution | GitHub / Contact |
 | :--- | :--- | :--- |
 | **George Adeh** | Team Lead & Technical/Visual Audit | [@georgeadeh](https://github.com/georgeadeh) |
-| **Kehinde Timilehin Mercy** | Initial Power BI Draft & Collaborative Refinement | *[kehindetimilehinutme2020@gmail.com]* |
-| *Olasumbo Abiodun* | *[Role / Contribution]* | *[olasumboabiodun23@gmail.com]* |
-| *[Member Name]* | *[Role / Contribution]* | *[@username]* |
-| *[Member Name]* | *[Role / Contribution]* | *[@username]* |
-| *[Member Name]* | *[Role / Contribution]* | *[@username]* |
+| **Kehinde Timilehin Mercy** | Initial Power BI Draft & Collaborative Refinement | kehindetimilehinutme2020@gmail.com |
+| **Olasumbo Abiodun** | Active Contributor | olasumboabiodun23@gmail.com |
+| Adeniyi Samuel | Inactive | ohlemmya@gmail.com |
+| Adewale Daniel Adelekan | Inactive | danieladewale987@gmail.com |
+| Amao Aramide Oluwafunmilola | Inactive | amaolola90@gmail.com |
+| Dominion M. ADELEYE | Inactive | adedominion07@gmail.com |
+| Eguono Gold Okoyo | Inactive | goldeguono90@gmail.com |
+| Enobong Ukpong Ukpong | Inactive | enobongukpong201@gmail.com |
+| Faith | Inactive | araoyinbofaith@gmail.com |
+| Fatimah | Inactive | fatbiodtee@gmail.com |
+| GABRIEL MEDIA | Inactive | gabrielmedia001@gmail.com |
+| hazanadejoke | Inactive | hazanadejoke@gmail.com |
+| Iseoluwa Adeola Lawal | Inactive | iseoluwalawal@gmail.com |
+| Ojelade | Inactive | tohibatojelade@gmail.com |
+| Olayinka Emmanuel | Inactive | emmytallxt@gmail.com |
+| Promise Effiong | Inactive | sundaypromise90@gmail.com |
+| Rukevwe | Inactive | sharonabiodun11@gmail.com |
+| Testimony Oyedele | Inactive | testimonyoyedele34@gmail.com |
+| Victoria Omolara Idowu | Inactive | vicidvogue@gmail.com |
 
 ## Repository Structure
 ```text
