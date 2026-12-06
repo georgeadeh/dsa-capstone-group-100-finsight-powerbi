@@ -1,4 +1,5 @@
 # FinSight Financial Performance Dashboard (Group 100)
+**[View Live Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTMyMDJiY2ItNjBjNi00NWM3LWEzYzgtYjk1OWFjMzZhYzNlIiwidCI6Ijk4NThlNmNkLTZiZTgtNDIxYi05ZTQ4LTJhOGEyNmZlNDgwMCJ9)**
 
 An executive 4-page Power BI financial analytics report developed by **Data Analysis Capstone Group 100**. This project transforms raw general ledger and operational data into an interactive decision-support suite for FinSight Distribution & Consumer Products Ltd.
 
