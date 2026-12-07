@@ -35,26 +35,33 @@ An executive 4-page Power BI financial analytics report developed by **Data Anal
 * **Data Preparation:** Microsoft Excel
 ## Contributors — Group 100
 
+### Active Members
+
 | Name | Role / Contribution | GitHub / Contact |
 | :--- | :--- | :--- |
 | **George Adeh** | Team Lead & Technical/Visual Audit | [@georgeadeh](https://github.com/georgeadeh) |
 | **Kehinde Timilehin Mercy** | Initial Power BI Draft & Collaborative Refinement | kehindetimilehinutme2020@gmail.com |
 | **Olasumbo Abiodun** | Active Contributor | olasumboabiodun23@gmail.com |
-| Adeniyi Samuel | Inactive | ohlemmya@gmail.com |
-| Adewale Daniel Adelekan | Inactive | danieladewale987@gmail.com |
-| Amao Aramide Oluwafunmilola | Inactive | amaolola90@gmail.com |
-| Dominion M. ADELEYE | Inactive | adedominion07@gmail.com |
-| Eguono Gold Okoyo | Inactive | goldeguono90@gmail.com |
-| Enobong Ukpong Ukpong | Inactive | enobongukpong201@gmail.com |
-| Faith | Inactive | araoyinbofaith@gmail.com |
-| Fatimah | Inactive | fatbiodtee@gmail.com |
-| GABRIEL MEDIA | Inactive | gabrielmedia001@gmail.com |
-| hazanadejoke | Inactive | hazanadejoke@gmail.com |
-| Iseoluwa Adeola Lawal | Inactive | iseoluwalawal@gmail.com |
-| Ojelade | Inactive | tohibatojelade@gmail.com |
-| Olayinka Emmanuel | Inactive | emmytallxt@gmail.com |
-| Promise Effiong | Inactive | sundaypromise90@gmail.com |
-| Rukevwe | Inactive | sharonabiodun11@gmail.com |
-| Testimony Oyedele | Inactive | testimonyoyedele34@gmail.com |
-| Victoria Omolara Idowu | Inactive | vicidvogue@gmail.com |
+| **Eguono Gold Okoyo** | Active Contributor (New Team Member) | goldeguono90@gmail.com |
+
+### Inactive Members
+
+| Name | Email |
+| :--- | :--- |
+| Adeniyi Samuel | ohlemmya@gmail.com |
+| Adewale Daniel Adelekan | danieladewale987@gmail.com |
+| Amao Aramide Oluwafunmilola | amaolola90@gmail.com |
+| Dominion M. ADELEYE | adedominion07@gmail.com |
+| Enobong Ukpong Ukpong | enobongukpong201@gmail.com |
+| Faith | araoyinbofaith@gmail.com |
+| Fatimah | fatbiodtee@gmail.com |
+| GABRIEL MEDIA | gabrielmedia001@gmail.com |
+| hazanadejoke | hazanadejoke@gmail.com |
+| Iseoluwa Adeola Lawal | iseoluwalawal@gmail.com |
+| Ojelade | tohibatojelade@gmail.com |
+| Olayinka Emmanuel | emmytallxt@gmail.com |
+| Promise Effiong | sundaypromise90@gmail.com |
+| Rukevwe | sharonabiodun11@gmail.com |
+| Testimony Oyedele | testimonyoyedele34@gmail.com |
+| Victoria Omolara Idowu | vicidvogue@gmail.com |
 
