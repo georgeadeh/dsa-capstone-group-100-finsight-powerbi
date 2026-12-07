@@ -42,6 +42,9 @@ An executive 4-page Power BI financial analytics report developed by **Data Anal
 | **George Adeh** | Team Lead & Technical/Visual Audit | [@georgeadeh](https://github.com/georgeadeh) |
 | **Kehinde Timilehin Mercy** | Initial Power BI Draft & Collaborative Refinement | kehindetimilehinutme2020@gmail.com |
 | **Olasumbo Abiodun** | Active Contributor | olasumboabiodun23@gmail.com |
+| **Olayinka Emmanuel** | Active Contributor | emmytallxt@gmail.com |
+| **GABRIEL MEDIA ** | Active Contributor | gabrielmedia001@gmail.com |
+| **Amao Aramide Oluwafunmilola ** | Active Contributor | amaolola90@gmail.com |
 | **Eguono Gold Okoyo** | Active Contributor (New Team Member) | goldeguono90@gmail.com |
 
 ### Inactive Members
@@ -50,16 +53,13 @@ An executive 4-page Power BI financial analytics report developed by **Data Anal
 | :--- | :--- |
 | Adeniyi Samuel | ohlemmya@gmail.com |
 | Adewale Daniel Adelekan | danieladewale987@gmail.com |
-| Amao Aramide Oluwafunmilola | amaolola90@gmail.com |
 | Dominion M. ADELEYE | adedominion07@gmail.com |
 | Enobong Ukpong Ukpong | enobongukpong201@gmail.com |
 | Faith | araoyinbofaith@gmail.com |
 | Fatimah | fatbiodtee@gmail.com |
-| GABRIEL MEDIA | gabrielmedia001@gmail.com |
 | hazanadejoke | hazanadejoke@gmail.com |
 | Iseoluwa Adeola Lawal | iseoluwalawal@gmail.com |
 | Ojelade | tohibatojelade@gmail.com |
-| Olayinka Emmanuel | emmytallxt@gmail.com |
 | Promise Effiong | sundaypromise90@gmail.com |
 | Rukevwe | sharonabiodun11@gmail.com |
 | Testimony Oyedele | testimonyoyedele34@gmail.com |
