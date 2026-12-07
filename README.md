@@ -43,8 +43,8 @@ An executive 4-page Power BI financial analytics report developed by **Data Anal
 | **Kehinde Timilehin Mercy** | Initial Power BI Draft & Collaborative Refinement | kehindetimilehinutme2020@gmail.com |
 | **Olasumbo Abiodun** | Active Contributor | olasumboabiodun23@gmail.com |
 | **Olayinka Emmanuel** | Active Contributor | emmytallxt@gmail.com |
-| **GABRIEL MEDIA ** | Active Contributor | gabrielmedia001@gmail.com |
-| **Amao Aramide Oluwafunmilola ** | Active Contributor | amaolola90@gmail.com |
+| **GABRIEL MEDIA** | Active Contributor | gabrielmedia001@gmail.com |
+| **Amao Aramide Oluwafunmilola** | Active Contributor | amaolola90@gmail.com |
 | **Eguono Gold Okoyo** | Active Contributor (New Team Member) | goldeguono90@gmail.com |
 
 ### Inactive Members
